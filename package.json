@@ -4,7 +4,7 @@
   "description": "Code sample for the Forge Reality Capture (photo to 3D) API",
   "main": "start.js",
   "scripts": {
-    "start": "node start.js"
+    "start": "node init && node start.js"
   },
   "keywords": [
     "ReCap",
